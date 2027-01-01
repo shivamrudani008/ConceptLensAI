@@ -1,0 +1,6 @@
+{
+  "name": "ConceptLens AI",
+  "description": "Interactive STEM Exam & Concept Visualizer with 8 live 60fps Physics, Calculus, and Computer Science simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
